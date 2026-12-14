@@ -154,26 +154,11 @@ QR-based event feedback collection platform with analytics dashboards, review ma
 
 <p align="center">
   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=AG3905&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img src="https://streak-stats.demolab.com?user=AG3905&theme=tokyonight&hide_border=true" />
 </p>
 
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AG3905&layout=compact&theme=tokyonight&hide_border=true" />
-  
-</p>
-
----
-
-## 💻 Competitive Programming
 
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/Ayush_3905?theme=dark&font=Fira%20Code&ext=heatmap" />
-</p>
-
----
-
-<p align="center">
-  <b>Keep Learning. Keep Building. Keep Growing.</b>
+  <b>Keep Learning. Kep Building. Keep Growing.</b>
 </p>
 
 <p align="center">
