@@ -17,10 +17,8 @@ Software Engineer | Full Stack Developer | AI Enthusiast
 
 ## 🚀 About Me
 
-- 💼 Selected at Bank of America as a Software Engineer Apprentice.
 - 🎓 Pursuing B.Tech in Computer Science and Engineering at Parul University.
-- 🏆 ServiceNow Certified System Administrator (CSA).
-- 🏆 ServiceNow Certified Application Developer (CAD).
+- 🏆 ServiceNow Certified System Administrator (CSA) & ServiceNow Certified Application Developer (CAD).
 - 💻 Solved 1000+ DSA problems across coding platforms.
 - 🌱 Currently learning Java, Spring Boot and System Design.
 - 🤖 Interested in AI, Backend Engineering and Automation.
