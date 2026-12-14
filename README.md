@@ -39,11 +39,9 @@ Software Engineer | Full Stack Developer | AI Enthusiast
 ### Programming Languages
 
 ![Languages](https://skillicons.dev/icons?i=java,js,ts,python,c,cpp)
-
 ### Frontend Development
 
 ![Frontend](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap)
-
 ### Backend Development
 
 ![Backend](https://skillicons.dev/icons?i=nodejs,express,flask)
@@ -158,18 +156,13 @@ QR-based event feedback collection platform with analytics dashboards, review ma
 
 <p align="center">
   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=AG3905&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AG3905&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=AG3905&theme=tokyonight&hide_border=true" />
 </p>
 
----
-
-## 📈 Contribution Activity
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=AG3905&theme=tokyo-night&hide_border=true)](https://github.com/AG3905)
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AG3905&layout=compact&theme=tokyonight&hide_border=true" />
+  
+</p>
 
 ---
 
